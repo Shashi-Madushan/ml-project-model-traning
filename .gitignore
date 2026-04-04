@@ -1,0 +1,4 @@
+artifacts/
+mlruns/
+*.db
+.Ds_Store
